@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Chef Pro</title>
+  </head>
+  <body>
+    <header>
+      <h1>Portfolio Chef</h1>
+      <nav>
+        <ul type="none">
+          <li><a href="#profile">Tentang</a></li>
+          <li><a href="#resep">Resep</a></li>
+          <li><a href="#kontak">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Profile -->
+
+    <div id="profile">
+      <div class="kontenProfile">
+        <img src="vektorPeople.png" alt="Foto Chef" width="200" />
+        <h1>Febian Eldriano</h1>
+        <h3>Chef Profesional</h3>
+        <p>
+          Perkenalkan nama saya Febian Eldriano bekerja sebagai Spesialis
+          masakan Nusantara. Berpengalaman 100 tahun di dapur restoran bintang 5
+          dan memiliki katering acara khusus. Fokus pada teknik rasa,
+          presentasi, dan pengalaman makan.
+        </p>
+      </div>
+    </div>
+
+    <!-- Resep -->
+
+    <div id="resep">
+      <div class="kontenResep">
+        <h1>Resep Andalan</h1>
+        <p>
+          Saya Menyediakan resep yg disertai bahan bahan, dan cara membuatnya
+        </p>
+
+        <div class="judulResep">
+          <img src="imgNasgor.png" alt="Foto NasGor" width="420" />
+          <h2>Nasi Goreng Nusantara</h2>
+          <p>
+            Perpaduan bumbu tradisional dengan sentuhan saus tiram dan acar
+            timun segar
+          </p>
+        </div>
+
+        <div class="bahan">
+          <h4>Bahan Bahan</h4>
+          <ul>
+            <li>1 siung bawang putih, iris tipis</li>
+            <li>1 siung bawang merah, iris tipis</li>
+            <li>2 buah cabai rawit atau sesuai selera, iris tipis</li>
+            <li>1 buah cabai merah atau sesuai selera, iris tipis</li>
+            <li>Kecap manis</li>
+            <li>Minyak goreng</li>
+            <li>Garam</li>
+            <li>Bumbu penyedap</li>
+          </ul>
+        </div>
+
+        <div class="caraMasak">
+          <h4>Cara Membuat</h4>
+          <ol>
+            <li>
+              Panaskan minyak goreng di wajan, Lalu, tumis bawang putih dan
+              bawang merah hingga harum
+            </li>
+            <li>
+              Masukkan nasi dan bahan lainnya. Aduk sampai merata, koreksi rasa,
+              dan sajikan
+            </li>
+          </ol>
+        </div>
+
+        <div class="vidio">
+          <h4>Tonton Video Cara Memasak</h4>
+          <iframe
+            width="400"
+            height="200"
+            src="https://www.youtube.com/embed/sfRWr_JN6uQ"
+            title="Nasi Goreng Praktis - Sekali Lahap Bikin Ketagihan"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="audio">
+          <p>Atau coba dengarkan audio memasak :</p>
+          <audio controls src="NasiGoreng.mp3">
+            Browser Anda tidak mendukung video.
+          </audio>
+        </div>
+
+        <div class="rating">
+          <h4>Kasih Rating Resep Ini :</h4>
+          <form>
+            <table border="1">
+              <tr>
+                <td><label>Rating</label></td>
+                <td>
+                  <input type="radio" name="rating" value="1" /> Sangat Buruk<br />
+                  <input type="radio" name="rating" value="2" /> Kurang<br />
+                  <input type="radio" name="rating" value="3" /> Cukup<br />
+                  <input type="radio" name="rating" value="4" /> Baik<br />
+                  <input type="radio" name="rating" value="5" /> Luar Biasa
+                </td>
+              </tr>
+            </table>
+            <br />
+            <input type="submit" name="submit" value="Kirim Rating" />
+            <input type="reset" name="reset" value="Hapus" />
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Kontak -->
+
+    <div id="kontak">
+      <div class="kontenKontak">
+        <h1>Hubungi Saya</h1>
+        <form action="">
+          <table border="1">
+            <tr>
+              <td>
+                <label for="nama">Nama Lengkap</label>
+              </td>
+              <td>
+                <input
+                  type="text"
+                  id="nama"
+                  name="nama"
+                  required
+                  placeholder="Masukan Nama Kamu "
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <label for="email">Email</label>
+              </td>
+              <td>
+                <input
+                  type="text"
+                  id="email"
+                  name="email"
+                  required
+                  placeholder="ex@gmail.com"
+                  rows="4"
+                />
+              </td>
+            </tr>
+
+            <tr>
+              <td>
+                <label for="message"> Pesan </label>
+              </td>
+              <td>
+                <!-- <input id="message" name="message" placeholder="Masukan Pesan" required></input> -->
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  placeholder="Masukan Pesan"
+                  required
+                ></textarea>
+              </td>
+            </tr>
+          </table>
+          <br />
+          <input type="submit" name="submit" value="Kirim" />
+          <input type="reset" name="reset" value="Hapus" />
+        </form>
+      </div>
+    </div>
+
+    <footer>
+      <p>&copy; 2025 Febian Eldriano. Semua Hak Cipta Dilindungi.</p>
+    </footer>
+  </body>
+</html>
